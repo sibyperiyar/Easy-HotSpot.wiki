@@ -1,7 +1,9 @@
+**RouterOS Version**
+
 Version 6 of Mikrotik RouterOS with User manager and API services enabled is required for operating **Easy HotSpot**
 
 
-Kindly ensure
+**Kindly ensure**
 
 Hotspot is configured and user manager package is installed.
 
@@ -9,7 +11,7 @@ API Services are enabled, To enable it open WinBox, Go to IP / Services and ensu
 
 
 
-Default User Profiles in the router
+**Default User Profiles in the router**
 
 If required you can create User profiles in the Router using the User manager of the RouterOS
 
