@@ -19,4 +19,4 @@ If required you can create User profiles in the Router using the User manager of
 
 - Create user profiles with your specification.
 
-User Profiles can be created using the Interface of **Easy HotSpot**
+User Profiles can be created using the Interface of **Easy HotSpot** very easily.
