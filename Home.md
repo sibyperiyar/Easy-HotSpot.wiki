@@ -9,3 +9,4 @@ A MySql database need to be created in order to work, but the package will creat
 A preliminary visual documentation is available at <http://hotspot.helloperiyar.com>
 
 **Easy HotSpot** is suitable for WiFi hotspots of any size and capacity like small internet caffes to Hotels and Resorts and Educational institutions like Colleges/Universities, or Giant corporate houses employing 1000’s of simultaneous users in one location.
+![Main Menu Screenshot](https://cloud.githubusercontent.com/assets/25002010/25837302/cf46e816-34aa-11e7-93a8-fa7286df3fd5.jpg)
